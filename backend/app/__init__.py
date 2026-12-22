@@ -1,0 +1,1 @@
+"""UzCorpus backend application."""

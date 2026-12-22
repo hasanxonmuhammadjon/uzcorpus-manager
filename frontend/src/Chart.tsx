@@ -1,0 +1,2 @@
+import {ResponsiveContainer,BarChart,Bar,XAxis,YAxis,Tooltip,CartesianGrid} from 'recharts';
+export default function Chart({data,name='word'}:{data:any[],name?:string}){return <div className="chart"><ResponsiveContainer width="100%" height="100%"><BarChart data={data}><CartesianGrid vertical={false} stroke="#e7edf5"/><XAxis dataKey={name} tick={{fontSize:11}}/><YAxis allowDecimals={false}/><Tooltip/><Bar dataKey="count" name="Soni" fill="#1769D2" radius={[5,5,0,0]}/></BarChart></ResponsiveContainer></div>}

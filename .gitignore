@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+frontend/dist/
+*.tsbuildinfo
+data/*.db
+data/*.db-*
+data/corpora/
+.DS_Store

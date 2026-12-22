@@ -1,0 +1,10 @@
+UzCorpus Manager 0.3 / 2026-11-11
+Backend pytest: 12 passed (2 dependency deprecation warnings)
+Frontend Vitest API contracts: 4 passed
+Frontend TypeScript + Vite build: PASS
+HTTP integration: Vite proxy -> FastAPI -> temporary SQLite: PASS
+Integration checks: health, index HTML, create corpus, create document, 5 analysis kinds, dashboard
+Visual browser check: BLOCKED by local server isolation / browser socket restriction
+Windows BAT execution: NOT RUN (Linux environment)
+Large corpus performance testing: NOT RUN
+No demo records or user database included. Database is initialized on first server startup.
